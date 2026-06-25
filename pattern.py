@@ -180,8 +180,42 @@ for j in range(1, r + 1):
         number += 1
     print() """
 
-r = 5
+""" r = 5
 for j in range(r):
     for i in range(j + 1):
         print(chr(65 + i) + " ", end="")
+    print() """
+
+""" r = 5
+for j in range(r, -1, -1):
+    for i in range(j + 1):
+        print(chr(65 + i) + " ", end="")
+    print() """
+
+""" r = 5
+for j in range(r):
+    for i in range(j + 1):
+        print(chr(65 + j), end="")
+    print() """
+
+""" f = 5
+for j in range(f + 1):
+    for i in range(f - j, 0, -1):
+        print(" ", end="")
+    ch = 65
+    for a in range(2 * (j - 1) + 1):
+        if a < j:
+            print(chr(ch), end="")
+            ch += 1
+        else:
+            print(chr(ch - 2), end="")
+            ch -= 1
+    for q in range(f - j, 0, -1):
+        print(" ", end="")
+    print() """
+
+f = 6
+for j in range(f + 1):
+    for ch_code in range(ord('f') - j, ord('f') + 1):
+        print(chr(ch_code) + " ", end="")
     print()

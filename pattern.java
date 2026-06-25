@@ -196,22 +196,89 @@ public class pattern {
          * }
          */
 
-        /* int r = 5;
-        for (int j = 1; j <= r; j++) {
-            for (char ch = 'A'; ch <= 'A' + j; ch++) {
-                System.out.print(ch + ' ');
-            }
-            System.out.print("\n");
-        } */
+        /*
+         * int r = 5;
+         * for (int j = 1; j <= r; j++) {
+         * for (char ch = 'A'; ch <= 'A' + j; ch++) {
+         * System.out.print(ch + ' ');
+         * }
+         * System.out.print("\n");
+         * }
+         */
 
-        int r = 5;
-        for (int j = 0; j < r; j++) {
-            for (char ch = 'A'; ch <= 'A' + j; ch++) {
+        /*
+         * int r = 5;
+         * for (int j = 0; j < r; j++) {
+         * for (char ch = 'A'; ch <= 'A' + j; ch++) {
+         * System.out.print(ch + " ");
+         * }
+         * System.out.print("\n");
+         * }
+         */
+
+        /*
+         * int r = 5;
+         * for (int j = r; j >= 0; j--) {
+         * for (char ch = 'A'; ch <= 'A' + j; ch++) {
+         * System.out.print(ch + " ");
+         * }
+         * System.out.print("\n");
+         * }
+         */
+
+        /*
+         * int r = 5;
+         * for (int j = 0; j < r; j++) {
+         * char ch = 'A';
+         * for (int i = 0; i <= j; i++) {
+         * System.out.print(ch + j);
+         * }
+         * System.out.print("\n");
+         * }
+         */
+
+        /*
+         * int r = 5;
+         * for (int j = 0; j < r; j++) {
+         * char ch = 'A';
+         * for (int i = 0; i <= j; i++) {
+         * System.out.print((char) (ch + j));
+         * }
+         * System.out.print("\n");
+         * }
+         */
+
+        /*
+         * int f = 5;
+         * for (int j = 0; j <= f; j++) {
+         * for (int i = f - j; i >= 1; i--) {
+         * System.out.print(" ");
+         * }
+         * char ch = 'A';
+         * for (int a = 0; a <= 2 * (j - 1); a++) {
+         * if (a < j) {
+         * System.out.print(ch);
+         * ch++;
+         * } else {
+         * System.out.print((char) (ch - 2));
+         * ch--;
+         * }
+         * }
+         * for (int q = f - j; q >= 1; q--) {
+         * System.out.print(" ");
+         * }
+         * System.out.print("\n");
+         * }
+         */
+
+        int f = 6;
+        for (int j = 0; j <= f; j++) {
+            for (char ch = (char) ('f' - j); ch <= 'f'; ch++) {
                 System.out.print(ch + " ");
             }
             System.out.print("\n");
-        }
 
+        }
     }
 
 }

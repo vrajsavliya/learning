@@ -181,10 +181,55 @@ for (let j = 1; j <= r; j++) {
     process.stdout.write("\n");
 } */
 
-let r = 5;
+/* let r = 5;
 for (let j = 0; j < r; j++) {
     for (let i = 0; i <= j; i++) {
         process.stdout.write(String.fromCharCode(65 + i) + " ");
+    }
+    process.stdout.write("\n");
+} */
+
+/* let r = 5;
+for (let j = r; j >= 0; j--) {
+    for (let i = 0; i <= j; i++) {
+        process.stdout.write(String.fromCharCode(65 + i) + " ");
+    }
+    process.stdout.write("\n");
+} */
+
+/* let r = 5;
+for (let j = 0; j < r; j++) {
+    for (let i = 0; i <= j; i++) {
+        process.stdout.write(String.fromCharCode(65 + j));
+    }
+    process.stdout.write("\n");
+} */
+
+/* let f = 5;
+for (let j = 0; j <= f; j++) {
+    for (let i = f - j; i >= 1; i--) {
+        process.stdout.write(" ");
+    }
+    let ch = 65;
+    for (let a = 0; a <= 2 * (j - 1); a++) {
+        if (a < j) {
+            process.stdout.write(String.fromCharCode(ch));
+            ch++;
+        } else {
+            process.stdout.write(String.fromCharCode(ch - 2));
+            ch--;
+        }
+    }
+    for (let q = f - j; q >= 1; q--) {
+        process.stdout.write(" ");
+    }
+    process.stdout.write("\n");
+} */
+
+let f_val = 6;
+for (let j = 0; j <= f_val; j++) {
+    for (let ch_code = 'f'.charCodeAt(0) - j; ch_code <= 'f'.charCodeAt(0); ch_code++) {
+        process.stdout.write(String.fromCharCode(ch_code) + " ");
     }
     process.stdout.write("\n");
 }

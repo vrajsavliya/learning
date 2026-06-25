@@ -133,7 +133,7 @@ int main(){
 } */
 
 
-int main(){
+/* int main(){
     int r = 5;
         for (int j = 0; j < r; j++) {
             for (char ch = 'A'; ch <= 'A' + j; ch++) {
@@ -141,5 +141,63 @@ int main(){
             }
             cout << endl;
         }
+    return 0;
+} */
+
+/* int main(){
+    int r = 5;
+    for (int j = r; j >= 0; j--) {
+        for (char ch = 'A'; ch <= 'A' + j; ch++) {
+            cout << ch << " ";
+        }
+        cout << endl;
+    }
+    return 0;
+} */
+
+/* int main(){
+    int r = 5;
+    for (int j = 0; j < r; j++) {
+        char ch = 'A';
+        for (int i = 0; i <= j; i++) {
+            cout << (char)(ch + j);
+        }
+        cout << endl;
+    }
+    return 0;
+} */
+
+/* int main(){
+    int f = 5;
+    for (int j = 0; j <= f; j++) {
+        for (int i = f - j; i >= 1; i--) {
+            cout << " ";
+        }
+        char ch = 'A';
+        for (int a = 0; a <= 2 * (j - 1); a++) {
+            if (a < j) {
+                cout << ch;
+                ch++;
+            } else {
+                cout << (char)(ch - 2);
+                ch--;
+            }
+        }
+        for (int q = f - j; q >= 1; q--) {
+            cout << " ";
+        }
+        cout << endl;
+    }
+    return 0;
+} */
+
+int main(){
+    int f = 6;
+    for (int j = 0; j <= f; j++) {
+        for (char ch = (char)('f' - j); ch <= 'f'; ch++) {
+            cout << ch << " ";
+        }
+        cout << endl;
+    }
     return 0;
 }
