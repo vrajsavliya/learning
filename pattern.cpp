@@ -62,9 +62,9 @@ using namespace std;
 
 
 
-
+/* 
 int main(){
-int row = 6;
+ int row = 6;
         for (int j = 0; j <= (2 * row - 1); j++) {
             if (row > j) {
                 for (int i = 0; i <= j; i++) {
@@ -78,6 +78,68 @@ int row = 6;
                 cout<< endl;
 
             }
+        }
+    return 0;
+}*/
+
+
+/* int main(){
+    int start = 1;
+    for (int j = 1; j <= 5; j++) {
+        if (j % 2 == 0) {
+            start = 1;
+        } else {
+            start = 0;
+        }
+
+        for (int i = 1; i <= j; i++) {
+            start = 1 - start;
+            cout << start;
+        }
+        cout << endl;
+    }
+    return 0;
+}
+ */
+
+/* int main(){
+    int r = 5;
+    for (int j = 1; j <= r; j++) {
+        for (int i = 1; i <= j; i++) {
+            cout << i;
+        }
+        for (int q = 1; q <= 2 * (r - j); q++) {
+            cout << " ";
+        }
+        for (int d = j; d > 0; d--) {
+            cout << d;
+        }
+        cout << endl;
+    }
+    return 0;
+} */
+
+/* int main(){
+    int r = 5;
+    int number = 1;
+    for (int j = 1; j <= r; j++) {
+        for (int i = 1; i <= j; i++) {
+            cout << number << " ";
+            number++;
+        }
+        cout << endl;
+    }
+    return 0;
+} */
+
+
+int main(){
+    int r = 5;
+        for (int j = 0; j < r; j++) {
+            for (char ch = 'A'; ch <= 'A' + j; ch++) {
+                cout << ch<< " ";
+            }
+            cout << endl;
         }
     return 0;
 }

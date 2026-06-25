@@ -150,4 +150,38 @@ for j in range(2*row-1):
         print() 
 """
 
+""" start = 1
+for j in range(1, 6):
+    if j % 2 == 0:
+        start = 1
+    else:
+        start = 0
+    
+    for i in range(1, j + 1):
+        start = 1 - start
+        print(start, end="")
+    print() """
 
+""" r = 5
+for j in range(1, r + 1):
+    for i in range(1, j + 1):
+        print(i, end="")
+    for q in range(1, 2 * (r - j) + 1):
+        print(" ", end="")
+    for d in range(j, 0, -1):
+        print(d, end="")
+    print() """
+
+""" r = 5
+number = 1
+for j in range(1, r + 1):
+    for i in range(1, j + 1):
+        print(str(number) + " ", end="")
+        number += 1
+    print() """
+
+r = 5
+for j in range(r):
+    for i in range(j + 1):
+        print(chr(65 + i) + " ", end="")
+    print()
